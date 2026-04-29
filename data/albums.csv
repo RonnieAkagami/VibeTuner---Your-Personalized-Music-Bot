@@ -1,0 +1,21 @@
+id,album_name,artist_name,genre,description,image_path,mood,language
+1,Abbey Road,The Beatles,Classic Rock,"A masterpiece of classic rock featuring complex harmonies and iconic melodies.",assets/cover_rock.png,Chill,English
+2,Thriller,Michael Jackson,Pop,"The best-selling album of all time blending pop, rock, and funk.",assets/cover_pop.png,Party,English
+3,The Dark Side of the Moon,Pink Floyd,Progressive Rock,"A conceptual and atmospheric progressive rock album with profound themes.",assets/cover_rock.png,Trippy,English
+4,Kind of Blue,Miles Davis,Jazz,"A definitive modal jazz record with smooth and expressive improvisation.",assets/cover_jazz.png,Relaxing,English
+5,Random Access Memories,Daft Punk,Electronic / Disco,"A modern tribute to the era of disco and funk with futuristic electronic elements.",assets/cover_electronic.png,Upbeat,English
+6,To Pimp a Butterfly,Kendrick Lamar,Hip Hop,"A critically acclaimed hip hop album with deep lyrical content and jazz influences.",assets/cover_hiphop.png,Deep,English
+7,Nevermind,Nirvana,Grunge / Alternative Rock,"The quintessential grunge album that defined a generation with its raw energy.",assets/cover_rock.png,Energetic,English
+8,Rumours,Fleetwood Mac,Soft Rock,"A dramatic soft rock album known for its impeccable songwriting and production.",assets/cover_rock.png,Chill,English
+9,OK Computer,Radiohead,Alternative Rock,"A pioneering alternative rock album blending guitar-driven sound with electronic elements.",assets/cover_rock.png,Melancholic,English
+10,1989,Taylor Swift,Synth-Pop,"A transitional synth-pop album characterized by catchy hooks and upbeat rhythms.",assets/cover_pop.png,Upbeat,English
+11,Homework,Daft Punk,Electronic,"A foundational house and electronic music album with raw beats.",assets/cover_electronic.png,Party,English
+12,Illmatic,Nas,Hip Hop,"A landmark East Coast hip hop album renowned for its vivid storytelling.",assets/cover_hiphop.png,Gritty,English
+13,A Love Supreme,John Coltrane,Jazz,"A spiritual and complex jazz suite.",assets/cover_jazz.png,Relaxing,English
+14,Appetite for Destruction,Guns N' Roses,Hard Rock,"A gritty and energetic hard rock debut album.",assets/cover_rock.png,Energetic,English
+15,Future Nostalgia,Dua Lipa,Pop / Disco,"A modern pop album infused with retro disco influences.",assets/cover_pop.png,Party,English
+16,Yeh Jawaani Hai Deewani,Pritam,Bollywood / Pop,"The ultimate Bollywood party soundtrack packed with high-energy dance numbers.",assets/cover_pop.png,Party,Hindi
+17,Rockstar,A.R. Rahman,Bollywood / Sufi Rock,"A spiritual and intense musical journey blending sufi rock with emotional depth.",assets/cover_rock.png,Intense,Hindi
+18,Kapoor & Sons,Amaal Mallik & Badshah,Bollywood / Dance,"High energy dance tracks perfect for clubbing and house parties.",assets/cover_electronic.png,Party,Hindi
+19,Lofi Hindi Mix,Various Artists,Lofi / Chill,"Relaxing lofi beats mixed with classic hindi melodies.",assets/cover_jazz.png,Relaxing,Hindi
+20,Desi Hip Hop Anthems,DIVINE & Naezy,Hip Hop / Rap,"Gritty street rap straight from the underground hip hop scene of Mumbai.",assets/cover_hiphop.png,Energetic,Hindi
